@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi! 👋 I'm Gabriela Dias
 
-<!--
-**gabrieladiasdev/gabrieladiasdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Development student
+💻 Interested in Software Development and Backend
+🐍 Currently learning Python
+🌐 Knowledge of HTML and CSS
+🚀 Transitioning into a career in Technology
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Development student building my skills through hands-on learning and practical projects.
+
+I'm currently focusing on Python and interested in backend development. I'm looking for an internship or entry-level opportunity in Software Development where I can continue learning, contribute to a team, and grow professionally.
+
+## Technologies
+
+* Python
+* HTML
+* CSS
+
+## Goals
+
+Build practical projects, improve my software development skills, and start my professional career in Technology.
