@@ -1,9 +1,6 @@
 # Hi! 👋 I'm Gabriela Dias
 
 🎓 Software Development student
-💻 Interested in Software Development and Backend
-🐍 Currently learning Python
-🌐 Knowledge of HTML and CSS
 🚀 Transitioning into a career in Technology
 
 ## About Me
